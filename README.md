@@ -200,7 +200,7 @@ PARTY STATUS:  "Open to Software Engineering, AI & Cloud Internships"
 <br />
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vimal-singh-dev&theme=tokyonight" width="98%" alt="Contribution Graph" />
+  <img src="https://ghchart.rshah.org/00E5FF/vimal-singh-dev" width="98%" alt="Vimal Singh GitHub Contribution Chart" />
 </div>
 
 ---
